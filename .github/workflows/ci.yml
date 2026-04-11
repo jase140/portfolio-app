@@ -9,6 +9,6 @@ jobs:
             - name: checkout code
               run: actions/checkout@v4
             - name: Build Image
-              run: docker build -t jase140/portfolio-app:latest .
+              run: docker build -t jase140/ciportfolio
             - name: List Image
               run: docker images
