@@ -7,7 +7,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: checkout code
-              run: actions/checkout@v2
+              uses: actions/checkout@v4
             - name: Build Image
               run: docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/ciportfolio
             - name: Docker login
